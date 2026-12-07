@@ -8,8 +8,8 @@ Identification:
 - Course code: IY499
 
 Declaration of Own Work:
-I certify this assignment to be my own work.
-For online sources, I have made comments about the source and added a link to the source where I have been able to find one.
+I confirm that this assignment is my own work.
+Where I have referred to online sources, I have provided comments detailing the reference and included a link to the source.
 
 Description:
 Student Progress Tracker is a python program to keep track of student's grades and progress. It displays a window created using Tkinter that prompts the user to enter a student's name, a subject and a grade between 0 and 100, then clicks a button.
