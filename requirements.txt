@@ -1,0 +1,2 @@
+# This project only uses tkinter, which comes with Python.
+# No extra packages need to be installed with pip.

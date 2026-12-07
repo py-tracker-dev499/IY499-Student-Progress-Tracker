@@ -1,0 +1,9 @@
+Ali Khan,Maths,85
+Ali Khan,English,72
+Ali Khan,Science,93
+Sara Ahmed,Maths,67
+Sara Ahmed,English,88
+Sara Ahmed,Science,79
+John Smith,Maths,91
+John Smith,English,64
+John Smith,Science,70
