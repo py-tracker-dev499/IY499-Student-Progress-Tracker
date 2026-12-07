@@ -48,7 +48,7 @@ StudentProgressTracker/
 - README.txt         This file
 
 Improvement, Development and Testing:
-The program was developed incrementally, with a commit to the GitHub repository after each step: the list of dictionaries and the add grade function, saving and loading the file, adding input checking with try and except, adding the linear search and bubble sort, adding the Tkinter window, and adding the bar chart.
+The program was developed incrementally (wrote and tested the logic in tracker.py first (in Colab) and then built the Tkinter window in main.py), with a commit to the GitHub repository after each step: the list of dictionaries and the add grade function, saving and loading the file, adding input checking with try and except, adding the linear search and bubble sort, adding the Tkinter window, and adding the bar chart. Then finalli I fixed the declaration in the README and moved the window creation so error messages show properly. I also tidied up the comments + added the chart title
 
 Tests carried out:
 - Valid cases: adding grades of 75, 0 and 100 works. Searching "ali khan" in lower case finds "Ali Khan". The order of the rankings is the same as the averages calculated by hand.
