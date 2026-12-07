@@ -162,6 +162,10 @@ def chart_clicked():
 
 
 
+window = tk.Tk()
+window.title("Student Progress Tracker")
+
+
 students = []
 
 try:
@@ -171,8 +175,7 @@ except OSError:
     messagebox.showerror("Load error", "The data file could not be opened. Starting with no students.")
 
 
-window = tk.Tk()
-window.title("Student Progress Tracker")
+
 
 tk.Label(window, text="Student name:").grid(row=0, column=0, sticky="w", padx=5, pady=5)
 name_entry = tk.Entry(window, width=30)
