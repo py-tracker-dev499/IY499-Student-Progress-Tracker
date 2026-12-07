@@ -27,10 +27,10 @@ def show_text(text):
     Args:
         text (str): The text to show.
     '''
-    output_box.config(state="normal")    # to change box, unlock
+    output_box.config(state="normal")    # inlock to change box
     output_box.delete("1.0", tk.END)
     output_box.insert(tk.END, text)
-    output_box.config(state="disabled")    # double lock
+    output_box.config(state="disabled")    # double lock for added security
 
 
 
@@ -134,7 +134,7 @@ def chart_clicked():
     bar_width = 60
     gap = 20
     chart_height = 300    # height for grade 100
-    left = 50    # for 0 to 100 lbls eave spc on left
+    left = 50    # for 0 to 100 labels save space on left
     bottom = 340    # bottom br y position 
     canvas_width = left + len(ranked) * (bar_width + gap) + gap
 
