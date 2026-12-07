@@ -94,7 +94,7 @@ def linear_search(students, target_name):
         int: The index of the student, or -1 if they are not found.
     '''
     for index in range(len(students)):
-        if students[index]["name"].lower() == target_name.lower():    # Cap letters ignored
+        if students[index]["name"].lower() == target_name.lower():    # Capital letters ignored
             return index
 
     return -1
@@ -153,11 +153,11 @@ def bubble_sort_by_average(students):
     Returns:
         list: A new sorted list. The original list is not changed.
     '''
-    sorted_students = students.copy()    #to not chng ordr save
+    sorted_students = students.copy()    #to not change order save
     n = len(sorted_students)
 
     for i in range(n - 1):
-        for j in range(n - 1 - i):    # in place the last i students
+        for j in range(n - 1 - i):    # last i students are already in place
 
             if calculate_average(sorted_students[j]) < calculate_average(sorted_students[j + 1]):
                 temp = sorted_students[j]    # swap the two students
@@ -188,7 +188,7 @@ def load_students(filename):
         file = open(filename, "r")
         lines = file.readlines()
     except FileNotFoundError:
-        return students, bad_lines    # no no. ofd files as first time running
+        return students, bad_lines    # no previous files as first time running
     finally:
         if file is not None:
             file.close()
@@ -211,7 +211,7 @@ def load_students(filename):
             grade = check_grade(parts[2])
             add_grade(students, name, subject, grade)
         except (ValueError, InvalidGradeError):
-            bad_lines = bad_lines + 1    # keep loading rest but ignore unwated data
+            bad_lines = bad_lines + 1    # keep loading rest but ignore unwanted data
 
     return students, bad_lines
 
